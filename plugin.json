@@ -1,0 +1,17 @@
+{
+  "name": "prj-knowledge-transfer-bus-factor",
+  "displayName": "Eliminating Single-Point-of-Failure Knowledge Silos (Bus Factor) (Xóa bỏ điểm nghẽn tri thức đơn lẻ và rủi ro Bus Factor)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-knowledge-transfer-bus-factor",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Eliminating Single-Point-of-Failure Knowledge Silos (Bus Factor) | Xóa bỏ điểm nghẽn tri thức đơn lẻ và rủi ro Bus Factor - Kiểm toán các quy trình trọng yếu phụ thuộc một cá nhân",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-knowledge-transfer-bus-factor (Xóa bỏ điểm nghẽn tri thức đơn lẻ và rủi ro Bus Factor) to my current task",
+    "Validate inputs and checklist for prj-knowledge-transfer-bus-factor"
+  ]
+}
